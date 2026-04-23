@@ -1,1 +1,2 @@
-SELECT * FROM products;
+ALTER TABLE products
+ADD barcode INT
